@@ -433,6 +433,15 @@ pub fn get_utilities_category() -> Category {
 
         // === ADDITIONAL UTILITIES ===
         Software::new(
+            "Klakk",
+            "winget install --id Klakk.Klakk --exact --source winget --scope user --silent --accept-package-agreements --accept-source-agreements",
+            "",
+            "",
+            "winget list --id Klakk.Klakk --exact",
+            "Typing sounds (WinGet install only, 3-day trial, then paid, unsigned)"
+        ),
+
+        Software::new(
             "Notepad++",
             "winget install Notepad++.Notepad++ --silent --accept-package-agreements --accept-source-agreements",
             "choco install notepadplusplus -y",
