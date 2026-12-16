@@ -84,6 +84,7 @@ static COMPREHENSIVE_ALIASES: &[(&str, &[&str])] = &[
     ("handbrake", &["handbrake", "handbrake-video-transcoder"]),
     ("ffmpeg", &["ffmpeg", "ff-mpeg"]),
     // Utilities
+    ("klakk", &["klakk version "]),
     ("7-zip", &["7zip", "7z", "sevenzip"]),
     ("winrar", &["winrar", "rar", "rarlab"]),
     ("peazip", &["peazip", "pea-zip"]),

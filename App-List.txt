@@ -45,6 +45,7 @@ OpenVPN Connect - Open source VPN client
 Malwarebytes - Anti-malware protection
 GlassWire - Network security monitoring and firewall
 Gpg4win - GNU Privacy Guard for Windows
+Klakk - Typing sounds (WinGet install only, 3-day trial, then paid, unsigned)
 Notepad++ - Advanced text editor with syntax highlighting
 Process Monitor - Real-time file system and registry monitoring
 OBS Studio - Video recording and live streaming software
